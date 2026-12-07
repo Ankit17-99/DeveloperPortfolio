@@ -1,0 +1,29 @@
+LINUX SYSTEM COMMANDS OUTPUT
+
+1. Current Directory:
+Command: pwd
+Output: /mnt/c/Users/ANKIT MISHRA/CSE103_Capstone/DeveloperPortfolio
+
+2. Kernel Information:
+Command: uname -a
+Output: Linux LAPTOP-FLJFM3RP 6.18.58.1-microsoft-standard-WSL2
+
+3. Operating System:
+Command: cat /etc/os-release
+Output: Ubuntu 26.04.1 LTS
+
+4. CPU Information:
+Command: lscpu
+Processor: AMD Ryzen AI 7 350 w/ Radeon 860M
+Cores: 8
+Threads: 16
+
+5. Memory Information:
+Command: free -h
+Total RAM: 11 GiB
+Available RAM: 10 GiB
+Swap: 3 GiB
+
+6. Disk Information:
+Command: lsblk
+Main WSL disk: 1 TB
